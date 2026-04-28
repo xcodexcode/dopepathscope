@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dopepathscope"
+version = "0.1.0"
+description = "Linux packet-path debugger for network engineers."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "xcodexcode" }]
+keywords = ["linux", "networking", "troubleshooting", "firewall", "routing"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: System :: Networking",
+  "Topic :: Utilities"
+]
+dependencies = []
+
+[project.scripts]
+dopepathscope = "dopepathscope.cli:main"
+dps = "dopepathscope.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
